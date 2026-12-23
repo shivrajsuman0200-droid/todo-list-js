@@ -1,12 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Todo List</title>
-</head>
-<body>
-    
-    
-</body>
+  </head>
+  <body>
+    <div id="container">
+      <header>
+        <h1>My to-do list</h1>
+        <p>A little progress goes a long way</p>
+      </header>
+      <main>
+        <form>
+          <input type="text" placeholder="Add a new task..." id="text" />
+          <button type="submit">+ Add</button>
+        </form>
+        <div id="tasks">
+          <p>Tasks</p>
+          <div class="task">
+            <input type="checkbox" name="task1" id="task1" />
+            <label for="task1">Sample task</label>
+            <button>x</button>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
 </html>
