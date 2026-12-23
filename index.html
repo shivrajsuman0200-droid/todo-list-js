@@ -4,12 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Todo List</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <div id="container">
       <header>
         <h1>My to-do list</h1>
-        <p>A little progress goes a long way</p>
+        <p id="subheading">A little progress goes a long way</p>
       </header>
       <main>
         <form>
@@ -17,10 +24,10 @@
           <button type="submit">+ Add</button>
         </form>
         <div id="tasks">
-          <p>Tasks</p>
+          <h2>Tasks</h2>
           <div class="task">
             <input type="checkbox" name="task1" id="task1" />
-            <label for="task1">Sample task</label>
+            <label for="task1" class="taskName">Sample task</label>
             <button>x</button>
           </div>
         </div>

@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F5F3FA;
+    font-family: "DM Sans", sans-serif;
+    color: #29243A;
+    padding: 20px;
+}
+
+/* Main Container */
+#container {
+    width: 100%;
+    max-width: 520px;
+    background-color: #FFFFFF;
+    border: 1px solid #EAE5F2;
+    border-radius: 18px;
+    padding: 36px;
+    box-shadow: 0 12px 40px rgba(65, 45, 100, 0.07);
+}
+
+/* Header */
+header {
+    margin-bottom: 32px;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    color: #29243A;
+    margin-bottom: 5px;
+}
+
+#subheading {
+    font-size: 14px;
+    font-weight: 400;
+    color: #928BA3;
+}
+
+/* Form */
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+form input[type="text"] {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 15px;
+    border: 1px solid #E5E0ED;
+    border-radius: 9px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    color: #29243A;
+    background-color: #FCFBFE;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+form input[type="text"]:focus {
+    border-color: #9875D5;
+    box-shadow: 0 0 0 3px rgba(152, 117, 213, 0.12);
+}
+
+form input::placeholder {
+    color: #AAA4B5;
+}
+
+form button {
+    padding: 0 20px;
+    border: none;
+    border-radius: 9px;
+    background-color: #8661C5;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+form button:hover {
+    background-color: #7049B0;
+}
+
+form button:active {
+    transform: scale(0.97);
+}
+
+/* Tasks Section */
+#tasks h2 {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #393248;
+}
+
+/* Individual Task */
+.task {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 12px;
+    border: 1px solid #EEEAF4;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    background-color: #FEFDFF;
+    transition: background-color 0.2s;
+}
+
+.task:hover {
+    background-color: #F9F7FC;
+}
+
+.task input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #8661C5;
+    cursor: pointer;
+}
+
+.taskName {
+    flex: 1;
+    font-size: 14px;
+    font-weight: 400;
+    color: #494257;
+    cursor: pointer;
+}
+
+.task button {
+    border: none;
+    background: transparent;
+    color: #A69DB4;
+    font-family: inherit;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 3px 7px;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.task button:hover {
+    color: #DC5555;
+    background-color: #FFF0F0;
+}
+
+/* Completed Task */
+.task input[type="checkbox"]:checked + .taskName {
+    text-decoration: line-through;
+    color: #A9A3B3;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    #container {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+}
